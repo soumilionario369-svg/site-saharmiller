@@ -27,8 +27,8 @@ window.SITE_CONFIG = {
   // The reference price/discount must be a genuine, supportable offer before publishing (see QA-CHECKLIST.md).
   PRICING: {
     referencePrice: "35.67",
-    discountPercentage: 30,
-    sellingPrice: "24.97",   // approved final price, never derived from the reference price
+    discountPercentage: 44,
+    sellingPrice: "19.97",   // approved final price, never derived from the reference price
     currency: "USD"
   },
 
